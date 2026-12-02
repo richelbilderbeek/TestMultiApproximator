@@ -2,7 +2,7 @@
 site_name = "TestMultiApproximator"
 site_url = "https://richelbilderbeek.github.io/TestMultiApproximator/"
 repo_url = "https://github.com/richelbilderbeek/TestMultiApproximator"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 nav = [
   { "Start" = "README.md"},
